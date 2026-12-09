@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+## Courses & Certificates
+
+- [Machine Learning with Python: Build Real-World ML Models](https://www.coursera.org/learn/machine-learning-with-python) — IBM course covering supervised and unsupervised learning, model evaluation, and practical machine-learning workflows with Python and scikit-learn.
+- [Python for Data Science & AI: Hands-On Development](https://www.coursera.org/learn/python-for-applied-data-science-ai) — IBM course covering Python fundamentals, Jupyter, NumPy, Pandas, and working with web data and APIs.
+- [Crash Course on Python](https://www.coursera.org/learn/python-crash-course) — Google course covering Python basics, common data structures, scripting, and simple automation.
+
+
 <!--
 **sanailahi1/sanailahi1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
